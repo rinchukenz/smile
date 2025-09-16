@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.smilevieu"
     },
     "web": {
       "output": "static",
@@ -30,12 +31,12 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "image": "./assets/images/logo-splash.png",
+          "resizeMode": "cover",
+          "backgroundColor": "#D7F1F5",
           "dark": {
-            "backgroundColor": "#000000"
+            "image": "./assets/images/logo-splash.png",
+            "backgroundColor": "#D7F1F5"
           }
         }
       ]
@@ -43,6 +44,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "dbbb8dcb-6232-4cac-a4d4-b8f59e0cc62a"
+      }
     }
   }
 }
